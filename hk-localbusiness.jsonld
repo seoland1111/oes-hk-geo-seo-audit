@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://yourcompany.com.hk/#organization",
+      "name": "Your Hong Kong Company Name",
+      "alternateName": "貴公司中文名稱",
+      "url": "https://yourcompany.com.hk/",
+      "telephone": "+852-XXXX-XXXX",
+      "priceRange": "HK$",
+      "areaServed": { "@type": "AdministrativeArea", "name": "Hong Kong" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Causeway Bay",
+        "addressLocality": "Hong Kong",
+        "addressCountry": "HK"
+      }
+    }
+  ]
+}
